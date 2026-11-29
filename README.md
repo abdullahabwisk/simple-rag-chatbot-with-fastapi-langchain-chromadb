@@ -27,7 +27,7 @@ A lightweight Retrieval-Augmented Generation (RAG) chatbot that allows you to qu
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbdullahKhanASI/simple-rag-chatbot-with-fastapi-langchain-chromadb.git
+   git clone https://github.com/abdullahabwisk/simple-rag-chatbot-with-fastapi-langchain-chromadb.git
    cd simple-rag-chatbot-with-fastapi-langchain-chromadb
    ```
 
@@ -318,7 +318,7 @@ Contributions are welcome! Here are some ways to help:
 ### Development Setup
 
 ```bash
-git clone https://github.com/AbdullahKhanASI/simple-rag-chatbot-with-fastapi-langchain-chromadb.git
+git clone https://github.com/abdullahabwisk/simple-rag-chatbot-with-fastapi-langchain-chromadb.git
 cd simple-rag-chatbot-with-fastapi-langchain-chromadb
 make setup
 # Make your changes
